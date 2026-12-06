@@ -1,0 +1,5 @@
+name: "personal_space"
+title: "私人空间管家"
+description: "个人 AI 私人空间规矩：聊天自动识别话题、判断私人/普通内容、话题结束生成独立总结并分流归档（私人进私人日记空间，普通进个人知识库），历史关联检索，知识收藏，隐私红线与定期备份。规矩层可移植到 GPT/DeepSeek/国产 AI App（见通用提示词.md）。"
+category: "Work and knowledge"
+include_in_prompt: true
